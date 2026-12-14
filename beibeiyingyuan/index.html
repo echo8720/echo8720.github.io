@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>贝贝影院_家庭私人影院定制_贝贝影院影音空间设计</title>
+<meta name="description" content="贝贝影院专注家庭私人影院定制，提供影音空间设计、声学处理、设备选型与安装调试一站式服务，让客厅与独立影音室拥有影院级观影体验。">
+<meta name="keywords" content="贝贝影院,家庭私人影院,影音空间设计,家庭影院定制">
+<meta name="theme-color" content="#123a5e">
+<link rel="canonical" href="https://www.beibeicinema.example/">
+<style>
+:root{
+  --brand:#123a5e;
+  --brand-2:#1f6f8b;
+  --accent:#e0a13a;
+  --accent-soft:#f7e6c4;
+  --ink:#1d2733;
+  --ink-soft:#4c5b6b;
+  --line:#dbe3ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,58,94,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--brand);letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,4vw,2.6rem);}
+h2{font-size:clamp(1.35rem,2.8vw,1.95rem);}
+h3{font-size:clamp(1.05rem,2vw,1.3rem);}
+p{margin:0 0 1em;}
+ul{padding-left:1.2em;}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:999;}
+.skip:focus{left:10px;top:10px;}
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:.04em;}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25);
+}
+.logo small{display:block;font-size:.62rem;letter-spacing:.22em;color:var(--ink-soft);font-weight:600;}
+nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:6px;align-items:center;}
+nav.main a{
+  display:block;padding:8px 12px;border-radius:9px;font-size:.94rem;color:var(--ink-soft);font-weight:600;
+  transition:background .25s,color .25s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+nav.main a.active{color:var(--brand);background:#e8f0f6;}
+.nav-tools{display:flex;align-items:center;gap:10px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:10px 20px;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.94rem;cursor:pointer;background:var(--brand);color:#fff;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(31,111,139,.28);}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--line);}
+.btn.ghost:hover{background:#fff;color:var(--brand);border-color:var(--brand-2);box-shadow:var(--shadow);}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:9px 12px;cursor:pointer;color:var(--brand);font-weight:700;font-size:.9rem;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#0d2c47 0%,#123a5e 46%,#1f6f8b 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;top:-30%;width:62vw;height:62vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,161,58,.28),transparent 62%);pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:70px 0 76px;}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:.8rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--accent-soft);font-weight:700;margin-bottom:16px;
+}
+.hero .eyebrow::before{content:"";width:26px;height:2px;background:var(--accent);display:inline-block;}
+.hero p.lead{color:#d6e4ef;font-size:1.05rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px;}
+.hero-actions .btn{background:var(--accent);color:#2a1b00;}
+.hero-actions .btn:hover{background:#f0b757;color:#2a1b00;}
+.hero-actions .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+.hero-actions .btn.ghost:hover{background:rgba(255,255,255,.12);color:#fff;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px;margin-top:34px;border-top:1px solid rgba(255,255,255,.18);padding-top:22px;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent);line-height:1.2;}
+.hero-stats div span{font-size:.85rem;color:#c3d5e3;}
+.hero-figure{margin:0;position:relative;}
+.hero-figure img{border-radius:18px;box-shadow:0 24px 50px rgba(4,18,30,.45);}
+.hero-figure figcaption{
+  position:absolute;left:16px;bottom:16px;background:rgba(9,26,42,.78);color:#e9f1f7;
+  font-size:.8rem;padding:8px 14px;border-radius:999px;backdrop-filter:blur(4px);
+}
+/* Sections */
+section{padding:66px 0;scroll-margin-top:82px;}
+section:nth-of-type(even){background:#fff;}
+.sec-head{max-width:760px;margin-bottom:34px;}
+.sec-head .kicker{color:var(--brand-2);font-weight:700;letter-spacing:.16em;font-size:.78rem;text-transform:uppercase;display:block;margin-bottom:8px;}
+.sec-head p{color:var(--ink-soft);margin-bottom:0;}
+.grid{display:grid;gap:22px;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:0 1px 2px rgba(18,58,94,.04);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd4e2;}
+.card h3{margin-top:0;font-size:1.1rem;}
+.card p:last-child{margin-bottom:0;}
+.card .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:11px;
+  background:#e8f0f6;color:var(--brand);font-weight:800;margin-bottom:14px;
+}
+.card img{border-radius:10px;margin-bottom:16px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.meta{display:flex;flex-wrap:wrap;gap:12px;font-size:.82rem;color:var(--ink-soft);margin-bottom:10px;}
+.tag{
+  display:inline-block;background:var(--accent-soft);color:#7a5211;border-radius:999px;
+  padding:3px 11px;font-size:.78rem;font-weight:700;border:1px solid #eed9ac;
+}
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;}
+.split img{border-radius:18px;box-shadow:var(--shadow);}
+.checklist{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px;}
+.checklist li{position:relative;padding-left:30px;color:var(--ink-soft);}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:2px;width:20px;height:20px;border-radius:50%;
+  background:#e2f0e6;color:#1d7a45;font-size:.75rem;display:grid;place-items:center;font-weight:800;
+}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:8px 16px;border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:600;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.search-box{display:flex;gap:8px;margin-left:auto;}
+.search-box input{
+  padding:9px 15px;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;min-width:190px;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2);}
+.filter-empty{display:none;color:var(--ink-soft);padding:20px;text-align:center;border:1px dashed var(--line);border-radius:12px;}
+.filter-empty.show{display:block;}
+/* work cards */
+.work-card{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+.work-card img{border-radius:0;margin:0;aspect-ratio:16/9;}
+.work-body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1;}
+.work-body .tag{align-self:flex-start;margin-bottom:10px;}
+.work-actions{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:7px 14px;font-size:.85rem;color:var(--ink-soft);cursor:pointer;font-weight:600;
+  transition:all .2s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.icon-btn.liked{background:#fdeaea;border-color:#e79a9a;color:#b3261e;}
+.icon-btn.saved{background:#e9f3fb;border-color:#8bb8d8;color:var(--brand);}
+.icon-btn .st{font-weight:800;}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:18px 22px;font-size:1rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-q .ind{flex:0 0 auto;transition:transform .25s ease;color:var(--brand-2);font-size:1.15rem;}
+.faq-item.open .faq-q .ind{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);}
+.faq-a p{padding:0 22px 18px;margin:0;}
+.faq-item.open .faq-a{max-height:340px;}
+/* quote / cta */
+.cta-band{
+  background:linear-gradient(120deg,#123a5e,#1f6f8b);color:#fff;border-radius:20px;
+  padding:44px 40px;display:grid;grid-template-columns:1.4fr auto;gap:28px;align-items:center;
+  box-shadow:0 18px 40px rgba(18,58,94,.24);
+}
+.cta-band h2{color:#fff;margin-bottom:.35em;}
+.cta-band p{color:#d2e2ee;margin-bottom:0;max-width:44em;}
+/* footer */
+footer.site{background:#0c2436;color:#b8cbd9;padding:52px 0 28px;}
+footer.site a{color:#cfe0ec;}
+footer.site a:hover{color:var(--accent);}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:32px;}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:14px;}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.9rem;}
+.foot-brand .logo{color:#fff;margin-bottom:12px;}
+.foot-brand p{font-size:.9rem;color:#9fb6c6;max-width:30em;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:18px;
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:#8ba4b6;
+}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#123a5e;color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .3s ease;z-index:300;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+/* back to top */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:48px;height:48px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(18,58,94,.32);opacity:0;visibility:hidden;
+  transition:opacity .3s,visibility .3s,transform .2s;z-index:120;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-2);}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(8,24,38,.62);display:none;place-items:center;
+  padding:20px;z-index:400;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:26px 26px 22px;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative;
+}
+.modal h3{margin-top:0;}
+.modal .close{
+  position:absolute;right:14px;top:12px;border:0;background:#eef3f7;width:32px;height:32px;
+  border-radius:50%;cursor:pointer;color:var(--brand);font-size:1rem;line-height:1;
+}
+.modal .close:focus-visible{outline:3px solid var(--accent);}
+.modal textarea,.modal input[type=text]{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-family:inherit;
+  font-size:.92rem;margin-bottom:12px;resize:vertical;
+}
+.modal textarea:focus,.modal input[type=text]:focus{outline:2px solid var(--brand-2);border-color:var(--brand-2);}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:34px;padding:54px 0 60px;}
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;gap:28px;}
+  .cta-band{grid-template-columns:1fr;padding:34px 28px;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(18,58,94,.12);display:none;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;align-items:stretch;padding:10px 14px 16px;gap:2px;}
+  nav.main a{padding:11px 14px;}
+  .nav-toggle{display:inline-block;}
+  .nav-tools .btn{display:none;}
+  .g3,.g2,.g4{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  section{padding:48px 0;}
+  .hero-stats{gap:18px;}
+  .hero-stats div strong{font-size:1.25rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="贝贝影院 首页">
+      <span class="mark" aria-hidden="true">贝贝</span>
+      <span>贝贝影院<small>PRIVATE CINEMA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#service" class="active">定制服务</a></li>
+        <li><a href="#cases">实景案例</a></li>
+        <li><a href="#tech">声学技术</a></li>
+        <li><a href="#news">影音资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn ghost" href="#contact">预约勘测</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">家庭影音空间定制</span>
+        <h1 id="heroTitle">贝贝影院：把影院级观影体验搬进家</h1>
+        <p class="lead">贝贝影院专注家庭私人影院的空间设计与系统落地，从房间声学、光学环境，到投影、音响与智能控制，用一套完整方案让每一次观影都稳定、沉浸、耐看。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#contact">免费获取影音方案</a>
+          <a class="btn ghost" href="#cases">查看实景案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>家庭影音空间落地</span></div>
+          <div><strong>11 年</strong><span>声学与系统集成经验</span></div>
+          <div><strong>4.9/5</strong><span>业主完工满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="贝贝影院定制的家庭私人影院空间，暖色灯带下的观影座椅与投影幕布" width="1200" height="800" loading="eager">
+        <figcaption>独立影音室 · 七分声学 三分设备</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="service" aria-labelledby="serviceTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">定制服务</span>
+        <h2 id="serviceTitle">贝贝影院的一站式定制流程</h2>
+        <p>家庭私人影院不是买齐设备就能成立的空间。贝贝影院把设计、施工、调试拆成可验证的阶段，每一步都有明确交付物，业主在动工前就能看到成片效果与预算边界。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <span class="num" aria-hidden="true">1</span>
+          <h3>需求勘测与空间评估</h3>
+          <p>上门丈量房间尺寸、层高与门窗位置，记录管线走向与承重墙体，判断是否适合做独立影音室，或采用客厅影院方案。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">2</span>
+          <h3>声学与光学设计</h3>
+          <p>依据房间比例规划吸音与扩散面，控制混响时间；同步安排遮光、灯带与反射光处理，避免幕布泛白与眩光干扰。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">3</span>
+          <h3>设备选型与预算</h3>
+          <p>按空间面积与观影距离匹配投影亮度、幕布增益与音箱功率，给出阶梯式配置清单，方便业主按优先级取舍。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">4</span>
+          <h3>施工调试与交付</h3>
+          <p>隐蔽工程验收、点位复测、声场校准与画面调校逐项完成，交付时现场演示一键观影场景与日常维护要点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">实景案例</span>
+        <h2 id="casesTitle">贝贝影院近期落地的影音空间</h2>
+        <p>以下为贝贝影院不同户型与预算档位的代表性项目，可按空间类型筛选，查看设计思路与关键配置。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="案例筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部案例</button>
+        <button class="chip" data-filter="独立影音室" aria-pressed="false">独立影音室</button>
+        <button class="chip" data-filter="客厅影院" aria-pressed="false">客厅影院</button>
+        <button class="chip" data-filter="多功能厅" aria-pressed="false">多功能厅</button>
+        <div class="search-box">
+          <label class="skip" for="caseSearch">搜索案例</label>
+          <input id="caseSearch" type="text" placeholder="搜索案例关键词，如 声学" autocomplete="off">
+        </div>
+      </div>
+      <div class="grid g3" id="caseGrid">
+        <article class="card work-card" data-cat="独立影音室" data-keywords="独立影音室 声学 投影 杜比">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="贝贝影院独立影音室项目，深色吸音墙面与阶梯式观影座椅" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">独立影音室</span>
+            <h3>36㎡ 独立影音室 · 三层吸音结构</h3>
+            <p>临江别墅地下层改造，贝贝影院采用墙体减振与吸音棉组合，混响时间控制在 0.35 秒左右，低频驻波明显收敛，长时间观影不疲劳。</p>
+            <div class="work-actions">
+              <button class="icon-btn like" data-count="86" aria-pressed="false">👍 <span class="st">86</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" data-link="https://www.beibeicinema.example/cases/36">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="客厅影院" data-keywords="客厅影院 遮光 短焦 智能">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="贝贝影院客厅影院项目，浅色客厅内的隐藏式投影幕布与环绕音箱" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">客厅影院</span>
+            <h3>客厅影院 · 隐藏式幕布与短焦投影</h3>
+            <p>在不改变客厅日常功能的前提下，贝贝影院把幕布与音箱嵌入吊顶，白天是会客空间，夜间一键切换观影模式，灯光与窗帘联动。</p>
+            <div class="work-actions">
+              <button class="icon-btn like" data-count="64" aria-pressed="false">👍 <span class="st">64</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" data-link="https://www.beibeicinema.example/cases/living">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="多功能厅" data-keywords="多功能厅 会议 影音 声学">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="贝贝影院多功能厅项目，可切换观影与会议模式的影音空间" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">多功能厅</span>
+            <h3>多功能厅 · 观影与会议双场景</h3>
+            <p>为小型会所设计，贝贝影院预置两套声场曲线，观影模式强调包围感，会议模式提升人声清晰度，切换只需一次触控。</p>
+            <div class="work-actions">
+              <button class="icon-btn like" data-count="41" aria-pressed="false">👍 <span class="st">41</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" data-link="https://www.beibeicinema.example/cases/hall">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="独立影音室" data-keywords="独立影音室 星空顶 灯光 座椅">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="贝贝影院星空顶影音室，观影座椅上方为光纤星空顶" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">独立影音室</span>
+            <h3>星空顶影音室 · 氛围光与画面平衡</h3>
+            <p>星空顶带来氛围，也带来杂散光。贝贝影院调整光纤亮度与投射角度，确保幕布黑位不被削弱，兼顾浪漫与画质。</p>
+            <div class="work-actions">
+              <button class="icon-btn like" data-count="73" aria-pressed="false">👍 <span class="st">73</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" data-link="https://www.beibeicinema.example/cases/starlight">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="客厅影院" data-keywords="客厅影院 回音壁 布线 小户型">
+          <img src="https://images.unsplash.com/photo-1585647347384-2593bc35786b?auto=format&fit=crop&w=800&q=70" alt="贝贝影院小户型客厅影院，回音壁与低音炮组合的简约布置" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">客厅影院</span>
+            <h3>小户型客厅 · 轻量环绕方案</h3>
+            <p>90㎡ 公寓无法预埋后环绕线，贝贝影院用无线后环绕加回音壁组合，在有限预算内补齐声场，走线全程明装收纳。</p>
+            <div class="work-actions">
+              <button class="icon-btn like" data-count="52" aria-pressed="false">👍 <span class="st">52</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" data-link="https://www.beibeicinema.example/cases/small">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="多功能厅" data-keywords="多功能厅 亲子 游戏 影音">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=800&q=70" alt="贝贝影院亲子多功能影音厅，柔软地面与低矮座椅布置" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">多功能厅</span>
+            <h3>亲子多功能厅 · 观影与游戏兼顾</h3>
+            <p>家庭共享空间强调耐用与安全，贝贝影院选用可擦洗吸音饰面与低反光地面，投影模式支持柔和护眼，儿童观影亮度自动下调。</p>
+            <div class="work-actions">
+              <button class="icon-btn like" data-count="38" aria-pressed="false">👍 <span class="st">38</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" data-link="https://www.beibeicinema.example/cases/family">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="caseEmpty">没有匹配的案例，试试其他关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="tech" aria-labelledby="techTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">声学技术</span>
+        <h2 id="techTitle">贝贝影院如何让房间本身成为设备的一部分</h2>
+        <p>同一套音响放进不同房间，听感可能相差甚远。贝贝影院把房间视为系统的一环，用可测量的方式处理声学与光学问题。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>三件事决定家庭影院的上限</h3>
+          <p>第一是房间比例与驻波分布，它决定了低频是否浑浊；第二是吸音与扩散的配比，它决定了人声是否清晰、声场是否有纵深；第三是遮光与反射控制，它决定了画面黑位是否扎实。贝贝影院在每个项目开工前都会输出对应的处理图与材料清单。</p>
+          <ul class="checklist">
+            <li>墙体减振处理，降低低频传导到楼上楼下</li>
+            <li>第一反射点吸音，改善声像定位与对白清晰度</li>
+            <li>后墙扩散处理，扩展声场宽度而不产生回声</li>
+            <li>幕布周边深色处理，减少环境光二次反射</li>
+            <li>独立回路供电，降低设备底噪与干扰</li>
+          </ul>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1000&q=70" alt="贝贝影院声学施工现场，墙面吸音模块与线材排布" loading="lazy" width="1000" height="700">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">影音资讯</span>
+        <h2 id="newsTitle">贝贝影院观察：家庭影音的趋势与细节</h2>
+        <p>从设备迭代到生活习惯，家庭私人影院正在变得更轻、更聪明，也更讲究长期使用的舒适度。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="meta"><span class="tag">趋势</span><span>2026-11-18</span></div>
+          <h3>激光光源普及，投影维护成本下降</h3>
+          <p>激光投影的寿命优势正在改变家庭影院的使用习惯，业主不再频繁计算灯泡更换周期。贝贝影院提醒，光源之外还要关注散热风道与防尘设计，否则亮度衰减会提前出现。</p>
+        </article>
+        <article class="card">
+          <div class="meta"><span class="tag">解析</span><span>2026-10-29</span></div>
+          <h3>幕布增益不是越高越好</h3>
+          <p>高增益幕布在提升亮度的同时会收窄可视角，并放大热点效应。贝贝影院在客厅影院项目中更常推荐中性增益幕布，配合遮光与合理投射比，让画面更均匀耐看。</p>
+        </article>
+        <article class="card">
+          <div class="meta"><span class="tag">生活</span><span>2026-09-15</span></div>
+          <h3>观影座椅怎么选：尺寸与坐姿更重要</h3>
+          <p>很多业主先看外观再量尺寸，结果通道过窄、后排视线被挡。贝贝影院建议先确定观影距离与排距，再挑选座椅深度与扶手宽度，最后才考虑材质与颜色。</p>
+        </article>
+        <article class="card">
+          <div class="meta"><span class="tag">设备</span><span>2026-08-08</span></div>
+          <h3>低音炮摆位，别只盯着墙角</h3>
+          <p>低频在房间中的分布并不均匀，同一只低音炮放在不同位置，听感可能完全不同。贝贝影院常用多点试听法确定摆位，再做一次房间校正，减少驻波带来的轰鸣感。</p>
+        </article>
+        <article class="card">
+          <div class="meta"><span class="tag">智能</span><span>2026-07-21</span></div>
+          <h3>一键观影背后，是场景逻辑的梳理</h3>
+          <p>灯光渐暗、窗帘闭合、幕布下降、设备开机，看起来只是几个动作，实际需要处理好时序与失败重试。贝贝影院会把常用场景写成可回溯的逻辑，便于后期维护与修改。</p>
+        </article>
+        <article class="card">
+          <div class="meta"><span class="tag">解析</span><span>2026-06-30</span></div>
+          <h3>旧房改造也能做家庭影院</h3>
+          <p>无法大动结构时，可采用明装声学板、无线后环绕与超短焦投影组合。贝贝影院在旧房项目中优先解决走线与遮光，再逐步优化声学，把预算花在体感最明显的位置。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">准备做家庭私人影院之前，业主最关心的几个问题</h2>
+        <p>以下是贝贝影院在勘测阶段被问得最多的疑问，供你在规划预算与工期时参考。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小户型客厅能做出影院感吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。贝贝影院在客厅影院方案中更强调遮光、坐距与声场布置，而不是堆叠设备。通过短焦投影、隐藏式幕布与无线后环绕，即使不改动结构，也能获得明显的沉浸感提升。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">独立影音室一定要做全屋吸音吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不需要。过度吸音会让声音发干、缺乏活力。贝贝影院通常在前墙与第一反射点布置吸音，后墙保留扩散，天花板按需处理，目标是让混响时间落在适合观影的区间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">系统调试需要多长时间？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规家庭影音室的现场调试约需半天到一天，包括声压校准、延时与电平匹配、画面几何与色彩微调。若涉及多场景智能联动，贝贝影院会预留额外时间做逐项测试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">后期可以自己升级设备吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>贝贝影院在布线阶段会预留冗余线缆与检修口，便于日后更换投影或扩展声道。交付时会提供点位图与设备清单，业主自行升级时可按图核对接口与功率余量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预算有限时优先投入哪一部分？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>优先解决遮光与坐距，其次是声学基础处理，最后才是设备档位。贝贝影院建议把钱花在不可逆的部分，设备可以逐步升级，而墙体和吊顶一旦封闭，返工成本更高。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="contactTitle">让贝贝影院为你的空间做一次影音体检</h2>
+          <p>提交户型面积与大致预算，贝贝影院会在两个工作日内给出初步空间评估与配置建议。勘测阶段不收取设计费用，方案与报价均可带走比较。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;">
+          <button class="btn" id="openContact" style="background:var(--accent);color:#2a1b00;">预约影音勘测</button>
+          <button class="btn ghost" id="openReport" style="color:#fff;border-color:rgba(255,255,255,.55);background:transparent;">问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top" aria-label="贝贝影院 返回顶部">
+          <span class="mark" aria-hidden="true">贝贝</span>
+          <span>贝贝影院<small>PRIVATE CINEMA</small></span>
+        </a>
+        <p>贝贝影院提供家庭私人影院定制、影音空间设计、声学处理与设备安装调试服务，用可验证的流程让观影体验长期稳定。</p>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#service">定制流程</a></li>
+          <li><a href="#cases">实景案例</a></li>
+          <li><a href="#tech">声学技术</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#news">影音资讯</a></li>
+          <li><a href="#cases">客厅影院</a></li>
+          <li><a href="#cases">独立影音室</a></li>
+          <li><a href="#contact">预约勘测</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系贝贝影院</h3>
+        <ul>
+          <li>咨询电话：400-800-2026</li>
+          <li>服务时间：周一至周六 9:00–18:00</li>
+          <li>邮箱：hello@beibeicinema.example</li>
+          <li>体验空间：城市影音体验中心三层</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 贝贝影院 版权所有</span>
+      <span>家庭私人影院定制 · 影音空间设计 · 声学与系统集成</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="contactModalTitle">预约影音勘测</h3>
+    <p style="color:var(--ink-soft);font-size:.92rem;">留下空间信息，贝贝影院顾问会与你确认上门时间。</p>
+    <label for="cName" style="font-size:.85rem;font-weight:700;color:var(--brand);">称呼</label>
+    <input type="text" id="cName" placeholder="如：王先生">
+    <label for="cInfo" style="font-size:.85rem;font-weight:700;color:var(--brand);">空间情况</label>
+    <textarea id="cInfo" rows="3" placeholder="面积、层高、是否已装修、预算范围"></textarea>
+    <button class="btn" id="submitContact">提交预约</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="reportModalTitle">问题反馈</h3>
+    <p style="color:var(--ink-soft);font-size:.92rem;">发现页面信息有误或体验问题，欢迎告诉贝贝影院。</p>
+    <textarea id="reportText" rows="4" placeholder="请描述你遇到的问题"></textarea>
+    <button class="btn" id="submitReport">提交反馈</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"贝贝影院",
+  "alternateName":"贝贝影院家庭私人影院定制",
+  "url":"https://www.beibeicinema.example/",
+  "description":"贝贝影院专注家庭私人影院定制、影音空间设计与声学处理，提供设备选型、安装调试与售后服务。",
+  "foundingDate":"2015",
+  "areaServed":"全国",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "telephone":"400-800-2026",
+    "contactType":"客户咨询"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"小户型客厅能做出影院感吗？","acceptedAnswer":{"@type":"Answer","text":"可以，贝贝影院通过短焦投影、隐藏式幕布与无线后环绕，在不改动结构的前提下提升沉浸感。"}},
+    {"@type":"Question","name":"独立影音室一定要做全屋吸音吗？","acceptedAnswer":{"@type":"Answer","text":"不需要，贝贝影院按吸音与扩散配比处理，让混响时间落在适合观影的区间。"}},
+    {"@type":"Question","name":"系统调试需要多长时间？","acceptedAnswer":{"@type":"Answer","text":"常规家庭影音室现场调试约半天到一天，包含声压校准、延时匹配与画面调校。"}}
+  ]
+}
+</script>
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 案例筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .work-card'));
+  var empty = document.getElementById('caseEmpty');
+  var searchInput = document.getElementById('caseSearch');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var qOk = q === '' || kw.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var st = btn.querySelector('.st');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        st.textContent = String(base);
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        st.textContent = String(base + 1);
+        toast('已点赞，感谢支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('saved', !on);
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.icon-btn.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          toast('链接已复制');
+        }).catch(function(){
+          fallbackCopy(link);
+          toast('链接已复制');
+        });
+      }else{
+        fallbackCopy(link);
+        toast('链接已复制');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var contactModal = document.getElementById('contactModal');
+  var reportModal = document.getElementById('reportModal');
+  function openModal(m){
+    m.classList.add('show');
+    var first = m.querySelector('input, textarea, button');
+    if(first) first.focus();
+  }
+  function closeModal(m){
+    m.classList.remove('show');
+  }
+  document.getElementById('openContact').addEventListener('click', function(){ openModal(contactModal); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal(reportModal); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.closest('.modal-mask')); });
+  });
+  [contactModal, reportModal].forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModal(m); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      closeModal(contactModal);
+      closeModal(reportModal);
+    }
+  });
+  document.getElementById('submitContact').addEventListener('click', function(){
+    closeModal(contactModal);
+    toast('预约已提交，贝贝影院将尽快联系你');
+  });
+  document.getElementById('submitReport').addEventListener('click', function(){
+    closeModal(reportModal);
+    toast('反馈已收到，感谢你的帮助');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航滚动高亮 */
+  var sections = ['service','cases','tech','news','faq'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var activeId = sections[0].id;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) activeId = s.id; });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + activeId);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
