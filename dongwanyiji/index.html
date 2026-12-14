@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东莞一级二区_东莞一级二区楼盘规划_东莞一级二区改善居住</title>
+<meta name="description" content="东莞一级二区是湾区南岸重点打造的现代居住与产城融合区域，提供住宅规划、配套交通、教育商业与购房指南等实用信息。">
+<meta name="keywords" content="东莞一级二区,东莞一级二区楼盘规划,东莞一级二区改善居住">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6b66;
+  --brand-deep:#0a4d49;
+  --brand-soft:#e6f3f1;
+  --accent:#c9862f;
+  --ink:#14221f;
+  --ink-2:#334743;
+  --muted:#5f7570;
+  --line:#d8e4e1;
+  --bg:#f4f8f7;
+  --white:#ffffff;
+  --radius:18px;
+  --shadow:0 12px 30px rgba(10,77,73,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.92rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.8rem;top:.8rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1.05rem,1rem + .6vw,1.35rem);letter-spacing:.5px;color:var(--brand-deep)}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#1f9d8f);display:grid;place-items:center;color:#fff;font-size:.95rem;box-shadow:0 6px 14px rgba(15,107,102,.28)}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);
+  padding:.45rem .7rem;border-radius:10px;font-weight:700;
+}
+.nav{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}
+.nav a{padding:.5rem .72rem;border-radius:10px;font-size:.93rem;color:var(--ink-2);font-weight:600;transition:.22s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.5rem 1rem;border-radius:999px;font-weight:700;font-size:.9rem;
+  border:1px solid var(--brand);transition:.22s;
+}
+.header-cta:hover{background:var(--brand-deep);transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#0a4d49 0%,#0f6b66 55%,#1f9d8f 100%);
+  color:#fff;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 300px at 85% 15%,rgba(255,255,255,.16),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;position:relative;z-index:1}
+.hero-tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;margin-bottom:.9rem}
+.hero h1{font-size:clamp(1.7rem,1.15rem + 2.4vw,2.85rem);line-height:1.25;margin:0 0 .8rem;letter-spacing:.5px}
+.hero p{color:rgba(255,255,255,.92);margin:0 0 1.4rem;font-size:clamp(.95rem,.9rem + .3vw,1.06rem);max-width:46ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.68rem 1.25rem;border-radius:999px;font-weight:700;font-size:.94rem;border:1px solid transparent;transition:.22s}
+.btn-primary{background:var(--accent);color:#2a1a04}
+.btn-primary:hover{background:#e09b3f;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;max-width:520px}
+.hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.7rem .8rem}
+.hero-stats b{display:block;font-size:clamp(1.15rem,1rem + 1vw,1.6rem);line-height:1.2}
+.hero-stats span{font-size:.78rem;color:rgba(255,255,255,.85)}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(3,40,37,.35);border:4px solid rgba(255,255,255,.18)}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.eyebrow{color:var(--brand);font-weight:800;letter-spacing:.12em;font-size:.82rem;margin:0 0 .35rem}
+.sec-head h2{font-size:clamp(1.4rem,1.1rem + 1.4vw,2.05rem);line-height:1.3;margin:0 0 .6rem;color:var(--brand-deep)}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:var(--white)}
+
+/* intro cards */
+.intro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:0 4px 14px rgba(10,77,73,.05);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcdcd6}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.icon-badge{width:44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:800;font-size:1.05rem;margin-bottom:.6rem}
+
+/* filter & search */
+.tools{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem .9rem;box-shadow:0 4px 12px rgba(10,77,73,.05);flex:1 1 240px;max-width:360px}
+.search-box input{border:0;outline:0;background:transparent;flex:1;padding:.35rem 0;font-size:.94rem;color:var(--ink)}
+.search-box button{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.4rem .9rem;font-weight:700;font-size:.86rem}
+.search-box button:hover{background:var(--brand-deep)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{background:var(--white);border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.38rem .9rem;font-size:.86rem;font-weight:600;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+.empty{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:14px;text-align:center;color:var(--muted);background:var(--white)}
+
+/* property cards */
+.prop-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.prop{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.prop:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.prop .thumb{position:relative;overflow:hidden}
+.prop .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .45s}
+.prop:hover .thumb img{transform:scale(1.05)}
+.badge{position:absolute;left:.7rem;top:.7rem;background:rgba(10,77,73,.9);color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:999px;font-weight:700}
+.prop-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.prop-body h3{margin:0;font-size:1.05rem;color:var(--brand-deep)}
+.prop-meta{color:var(--muted);font-size:.84rem}
+.prop-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.prop-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.price{color:var(--accent);font-weight:800;font-size:.98rem}
+.actions{display:flex;gap:.35rem}
+.mini{background:var(--brand-soft);border:1px solid #cfe6e2;color:var(--brand-deep);border-radius:999px;padding:.3rem .68rem;font-size:.8rem;font-weight:700;transition:.2s}
+.mini:hover{background:#d4ebe7}
+.mini.liked{background:#fdeeee;border-color:#f4c9c9;color:#b34d4d}
+.mini.saved{background:#fdf5e4;border-color:#f0d9aa;color:#8a6018}
+
+/* lifestyle */
+.life-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:center}
+.life-media{border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.life-media img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.timeline{display:grid;gap:.9rem}
+.tl-item{display:grid;grid-template-columns:auto 1fr;gap:.8rem;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;transition:.22s}
+.tl-item:hover{transform:translateX(4px);border-color:#bcdcd6}
+.tl-year{font-weight:800;color:var(--brand);font-size:.95rem;white-space:nowrap}
+.tl-item h3{margin:0 0 .2rem;font-size:1rem;color:var(--brand-deep)}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--white)}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-deep);font-weight:800;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f7fbfa}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;transition:.22s}
+details[open]{border-color:#a9d3cc;box-shadow:0 6px 18px rgba(10,77,73,.07)}
+summary{cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.25rem;font-weight:800;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:.6rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* comment / cta block */
+.cta-band{background:linear-gradient(120deg,#0a4d49,#136e68);color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;box-shadow:0 18px 40px rgba(10,77,73,.22)}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,1.05rem + 1.2vw,1.9rem);line-height:1.3}
+.cta-band p{margin:0 0 1.2rem;color:rgba(255,255,255,.9)}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{flex:1 1 180px;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;outline:0}
+.cta-form input::placeholder{color:rgba(255,255,255,.7)}
+.cta-form button{background:var(--accent);border:0;color:#2a1a04;font-weight:800;border-radius:999px;padding:.7rem 1.4rem}
+.cta-tip{font-size:.82rem;color:rgba(255,255,255,.78);margin-top:.7rem;min-height:1.2em}
+
+/* footer */
+footer{background:#0b2725;color:#cfe3e0;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer p{font-size:.9rem;margin:0 0 .6rem;color:#b9d2cf}
+footer a{color:#cfe3e0;font-size:.9rem;display:inline-block;margin:.18rem 0}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#93aeab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#0a4d49;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.22)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--white);color:var(--brand-deep);font-weight:800;display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+@media (max-width:1024px){
+  .intro-grid,.prop-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{max-width:620px}
+  .life-grid,.cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;background:var(--white);
+    border:1px solid var(--line);border-radius:14px;padding:.5rem;margin-bottom:.6rem;
+  }
+  .nav.open{display:flex}
+  .header-cta{display:none}
+  .intro-grid,.prop-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .foot-grid{grid-template-columns:1fr}
+  .to-top{right:12px;bottom:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"东莞一级二区",
+  "url":"https://www.dongguan-yijierqu.example",
+  "description":"东莞一级二区是湾区南岸重点打造的现代居住与产城融合区域，提供住宅规划、配套交通、教育商业与购房指南等实用信息。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.dongguan-yijierqu.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="东莞一级二区首页">
+      <span class="mark" aria-hidden="true">东</span>
+      <span>东莞一级二区</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav id="siteNav" class="nav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#value">区域价值</a>
+      <a href="#projects">楼盘精选</a>
+      <a href="#life">生活配套</a>
+      <a href="#data">规划数据</a>
+      <a href="#faq">常见问题</a>
+      <a class="header-cta" href="#contact">获取资料</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">湾区南岸 · 产城融合新片区</span>
+        <h1>东莞一级二区：宜居与产业并行生长的现代城区</h1>
+        <p>东莞一级二区以轨道、生态与公共服务为骨架，串联住宅社区、商业街区与产业园区。这里既有成熟城区的便利，也保留了大片可生长空间，适合自住改善与长期资产配置。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">查看精选楼盘</a>
+          <a class="btn btn-ghost" href="#value">了解区域价值</a>
+        </div>
+        <div class="hero-stats" aria-label="区域关键数据">
+          <div><b>38 km²</b><span>规划范围</span></div>
+          <div><b>6 条</b><span>主干通道</span></div>
+          <div><b>21 所</b><span>教育配套</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1200&q=70" alt="东莞一级二区城市道路上方的现代社区建筑群" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="value">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow">区域价值</p>
+        <h2>东莞一级二区为什么成为改善置业的关注点</h2>
+        <p>一个片区的价值，最终落在通勤效率、生活密度与公共资源三条线上。东莞一级二区在这三条线上都有清晰布局，形成"工作—居住—休闲"的短距离循环。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">轨</div>
+          <h3>轨道与路网双重支撑</h3>
+          <p>东莞一级二区内部形成"两横两纵"的主干道结构，并接入区域轨道走廊，通勤半径可覆盖多个产业与商务节点，减少跨区通行的不确定时间。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">绿</div>
+          <h3>生态廊道串联社区</h3>
+          <p>片区内以河涌生态带和带状公园作为骨架，居住组团沿绿廊展开。傍晚散步、周末骑行都有连续的公共空间，而不是零散的小块绿地。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">学</div>
+          <h3>教育医疗网点加密</h3>
+          <p>东莞一级二区规划多所中小学与社区医院，叠加商业综合体与文体场馆，让日常生活所需在步行与短途车程内即可完成。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="projects">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow">楼盘精选</p>
+        <h2>东莞一级二区热门居住项目一览</h2>
+        <p>以下项目按产品类型与配套位置整理，可通过关键词搜索或标签筛选快速定位。数据为示例口径，用于说明片区产品结构。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索楼盘名、户型或配套" aria-label="搜索东莞一级二区楼盘">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="chips" role="group" aria-label="按产品类型筛选">
+          <button class="chip on" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="改善" type="button">改善</button>
+          <button class="chip" data-tag="刚需" type="button">刚需</button>
+          <button class="chip" data-tag="学区" type="button">学区</button>
+          <button class="chip" data-tag="现房" type="button">现房</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">共展示 6 个项目</p>
+
+      <div class="prop-grid" id="propGrid">
+        <article class="prop" data-tags="改善 现房" data-name="澜庭悦邸 四房 大平层">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=70" alt="东莞一级二区澜庭悦邸改善型住宅外立面" width="800" height="500" loading="lazy">
+            <span class="badge">改善现房</span>
+          </div>
+          <div class="prop-body">
+            <h3>澜庭悦邸</h3>
+            <p class="prop-meta">东莞一级二区 · 中央组团 · 135–180㎡</p>
+            <p>面向多代同堂的改善产品，南向大面宽设计，社区内配林荫步道与架空层活动空间，交付标准偏高。</p>
+            <div class="prop-foot">
+              <span class="price">参考 2.6 万/㎡</span>
+              <div class="actions">
+                <button class="mini like" type="button" data-base="126">♥ <span>126</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="prop" data-tags="学区 改善" data-name="学府晴川 三房 学区">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="东莞一级二区学府晴川学区住宅与周边道路" width="800" height="500" loading="lazy">
+            <span class="badge">学区邻近</span>
+          </div>
+          <div class="prop-body">
+            <h3>学府晴川</h3>
+            <p class="prop-meta">东莞一级二区 · 东部片区 · 95–128㎡</p>
+            <p>邻近规划中小学与社区图书馆，通勤与接送路径清晰，主力为南北通透三房，适合重视教育资源的家庭。</p>
+            <div class="prop-foot">
+              <span class="price">参考 2.3 万/㎡</span>
+              <div class="actions">
+                <button class="mini like" type="button" data-base="98">♥ <span>98</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="prop" data-tags="刚需 现房" data-name="云栖里 小户型 拎包入住">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=70" alt="东莞一级二区云栖里社区公共绿地与住宅楼" width="800" height="500" loading="lazy">
+            <span class="badge">低门槛</span>
+          </div>
+          <div class="prop-body">
+            <h3>云栖里</h3>
+            <p class="prop-meta">东莞一级二区 · 南部组团 · 68–89㎡</p>
+            <p>面向首次置业的紧凑户型，园区临商业街，生活采购方便；部分楼栋已交付，可现场实勘了解采光与动线。</p>
+            <div class="prop-foot">
+              <span class="price">参考 1.9 万/㎡</span>
+              <div class="actions">
+                <button class="mini like" type="button" data-base="143">♥ <span>143</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="prop" data-tags="改善 学区" data-name="河畔序 湾景改善 大阳台">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=70" alt="东莞一级二区河畔序临水住宅与滨水绿道" width="800" height="500" loading="lazy">
+            <span class="badge">临水景观</span>
+          </div>
+          <div class="prop-body">
+            <h3>河畔序</h3>
+            <p class="prop-meta">东莞一级二区 · 滨水带 · 118–152㎡</p>
+            <p>沿生态廊道布置，阳台朝向开阔，配套慢行步道与运动场地。户型强调收纳与厨房效率，适合关注居住细节的改善客群。</p>
+            <div class="prop-foot">
+              <span class="price">参考 2.8 万/㎡</span>
+              <div class="actions">
+                <button class="mini like" type="button" data-base="211">♥ <span>211</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="prop" data-tags="刚需" data-name="悦邻公馆 通勤刚需">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=70" alt="东莞一级二区悦邻公馆靠近主干道的住宅楼" width="800" height="500" loading="lazy">
+            <span class="badge">通勤便利</span>
+          </div>
+          <div class="prop-body">
+            <h3>悦邻公馆</h3>
+            <p class="prop-meta">东莞一级二区 · 北部片区 · 72–96㎡</p>
+            <p>靠近片区主干道与公交首末站，适合在中部产业园区工作的人群。园区内设便利店与共享会客厅，日常节奏更轻。</p>
+            <div class="prop-foot">
+              <span class="price">参考 1.85 万/㎡</span>
+              <div class="actions">
+                <button class="mini like" type="button" data-base="76">♥ <span>76</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="prop" data-tags="现房 学区" data-name="锦汇城 现房社区">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=70" alt="东莞一级二区锦汇城已交付社区与中心广场" width="800" height="500" loading="lazy">
+            <span class="badge">即买即住</span>
+          </div>
+          <div class="prop-body">
+            <h3>锦汇城</h3>
+            <p class="prop-meta">东莞一级二区 · 中央组团 · 88–120㎡</p>
+            <p>成熟社区，中心广场与水景已成型，周边商业与教育设施运营稳定，适合不愿等待交付周期的家庭直接选购。</p>
+            <div class="prop-foot">
+              <span class="price">参考 2.15 万/㎡</span>
+              <div class="actions">
+                <button class="mini like" type="button" data-base="157">♥ <span>157</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配项目，试试"改善""学区"等其他关键词。</div>
+    </div>
+  </section>
+
+  <section id="life">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow">生活配套</p>
+        <h2>在东莞一级二区，一天可以这样安排</h2>
+        <p>片区规划强调"配套先行"，轨道、学校与商业同步落地，让生活半径不依赖跨区奔波。</p>
+      </div>
+      <div class="life-grid">
+        <figure class="life-media">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1100&q=70" alt="东莞一级二区傍晚的城市天际线与生态绿道" width="1100" height="688" loading="lazy">
+        </figure>
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="tl-year">07:30</span>
+            <div><h3>快速通勤</h3><p>从东莞一级二区社区出发，沿主干道或轨道走廊前往产业园区，减少换乘环节。</p></div>
+          </div>
+          <div class="tl-item">
+            <span class="tl-year">12:00</span>
+            <div><h3>社区商业午餐</h3><p>片区商业街与邻里中心集中餐饮、生鲜与生活服务，午间步行即可解决。</p></div>
+          </div>
+          <div class="tl-item">
+            <span class="tl-year">17:30</span>
+            <div><h3>放学与运动</h3><p>学校、运动场与公园相邻，接孩子后可直接进入绿地活动，不必折返。</p></div>
+          </div>
+          <div class="tl-item">
+            <span class="tl-year">20:00</span>
+            <div><h3>滨水慢行</h3><p>沿河生态廊道夜间照明完善，慢跑与散步人群形成稳定社区氛围。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="data">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow">规划数据</p>
+        <h2>东莞一级二区配套指标速览</h2>
+        <p>以下为片区公开规划口径的整理，方便比较不同组团的距离与资源。实际以现场与主管部门公示为准。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">东莞一级二区配套指标对照表</caption>
+          <thead>
+            <tr><th>配套类型</th><th>数量/规模</th><th>分布位置</th><th>说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>中小学</td><td>21 所</td><td>四个居住组团</td><td>含新建与改扩建学校，步行可达率较高</td></tr>
+            <tr><td>社区医院</td><td>6 处</td><td>中央与东部片区</td><td>承担常见病诊疗与健康管理</td></tr>
+            <tr><td>综合商业</td><td>4 座</td><td>轨道站点周边</td><td>集购物、餐饮与亲子业态</td></tr>
+            <tr><td>公园绿地</td><td>14 处</td><td>沿生态廊道</td><td>形成连续慢行系统</td></tr>
+            <tr><td>公交首末站</td><td>8 个</td><td>主要出入口</td><td>衔接片区内外通勤线路</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow">常见问题</p>
+        <h2>关于东莞一级二区的购房与居住疑问</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>东莞一级二区适合哪类置业人群？</summary>
+          <p>片区产品覆盖刚需到改善，通勤依赖公共交通或在周边产业园区工作的家庭更容易感受到便利；重视教育与社区公共空间的家庭也可重点关注东部与中央组团。</p>
+        </details>
+        <details>
+          <summary>片区内的通勤时间大概是多少？</summary>
+          <p>依托主干道与轨道走廊，东莞一级二区到周边产业与商务节点的时间相对可控。具体时长受早晚高峰与出发位置影响，建议结合自己工作地点实地测算。</p>
+        </details>
+        <details>
+          <summary>在东莞一级二区看房时应该注意什么？</summary>
+          <p>建议重点核对交付标准、物业费、车位配比与周边噪声源，同时查看学校与商业的开业进度，避免仅凭规划效果图判断。</p>
+        </details>
+        <details>
+          <summary>如何获取东莞一级二区最新资料？</summary>
+          <p>可填写下方信息登记，获取片区规划汇总、项目对比表与到访路线说明，我们会按你的关注类型整理内容。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>领取东莞一级二区置业资料包</h2>
+          <p>包含片区规划摘要、项目对比表与通勤路线示意，帮助你在有限时间内把片区看懂。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="ctaForm" novalidate>
+            <label class="sr-only" for="phoneInput" style="position:absolute;left:-9999px">手机号码</label>
+            <input id="phoneInput" type="tel" inputmode="numeric" placeholder="输入手机号获取资料" autocomplete="tel">
+            <button type="submit">立即领取</button>
+          </form>
+          <p class="cta-tip" id="ctaTip" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>东莞一级二区</h3>
+        <p>关注东莞一级二区的住宅规划、配套建设与改善居住体验，为置业者提供结构化的片区信息参考。</p>
+        <p>内容更新日期：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#value">区域价值</a><br>
+        <a href="#projects">楼盘精选</a><br>
+        <a href="#life">生活配套</a><br>
+        <a href="#data">规划数据</a><br>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>实用工具</h3>
+        <button class="mini" type="button" id="copyLink">复制当前链接</button><br><br>
+        <button class="mini" type="button" id="shareBtn">分享页面</button><br><br>
+        <button class="mini" type="button" id="reportBtn">内容反馈</button>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 东莞一级二区信息参考</span>
+      <span>本页面信息用于区域介绍与置业参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',String(open));
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* filter + search */
+  var grid=document.getElementById('propGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.prop'));
+  var chips=document.querySelectorAll('.chip');
+  var input=document.getElementById('searchInput');
+  var note=document.getElementById('filterNote');
+  var empty=document.getElementById('emptyState');
+  var currentTag='all';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var name=(card.getAttribute('data-name')||'').toLowerCase();
+      var matchTag=(currentTag==='all')||tags.indexOf(currentTag)>-1;
+      var text=card.textContent.toLowerCase();
+      var matchKw=!kw||name.indexOf(kw)>-1||text.indexOf(kw)>-1;
+      if(matchTag&&matchKw){card.style.display='';shown++;}else{card.style.display='none';}
+    });
+    note.textContent='共展示 '+shown+' 个项目';
+    empty.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('on');});
+      chip.classList.add('on');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    showToast('已按“'+(input.value.trim()||'全部')+'”筛选');
+  });
+  input.addEventListener('input',applyFilter);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  /* like & save */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.getAttribute('data-base'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent=base;
+      }else{
+        btn.classList.add('liked');
+        span.textContent=base+1;
+      }
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* copy link / share / report */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    showToast('已收到反馈，我们会尽快核对内容');
+  });
+
+  /* cta form */
+  var ctaForm=document.getElementById('ctaForm');
+  var phoneInput=document.getElementById('phoneInput');
+  var ctaTip=document.getElementById('ctaTip');
+  ctaForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=phoneInput.value.replace(/\s/g,'');
+    if(!/^1\d{10}$/.test(v)){
+      ctaTip.textContent='请输入 11 位手机号码，方便发送资料。';
+      phoneInput.focus();
+      return;
+    }
+    ctaTip.textContent='登记成功，资料将发送至 '+v.slice(0,3)+'****'+v.slice(7)+'。';
+    phoneInput.value='';
+    showToast('已提交，感谢关注东莞一级二区');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>360);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
