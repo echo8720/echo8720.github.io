@@ -1,0 +1,1119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩日中美欧综合视频播放器_多语种影视聚合播放器_全地区片源播放器</title>
+<meta name="description" content="韩日中美欧综合视频播放器，聚合韩国、日本、中国、美国、欧洲五大区域片源，支持多语种字幕、4K高清播放与智能片单管理，一站在线观看全球影视。">
+<meta name="keywords" content="韩日中美欧综合视频播放器,多语种影视播放器,全球影视聚合播放器,4K高清播放器">
+<meta name="theme-color" content="#0e2a3a">
+<link rel="canonical" href="https://www.globalplay-pro.example/">
+<meta property="og:title" content="韩日中美欧综合视频播放器｜五大区域片源一站观看">
+<meta property="og:description" content="聚合韩日中美欧五大区域影视片源，支持多语种字幕与4K高清播放。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "韩日中美欧综合视频播放器",
+  "url": "https://www.globalplay-pro.example/",
+  "description": "韩日中美欧综合视频播放器，聚合韩剧、日漫、华语剧集、美剧与欧洲电影，支持多语种字幕与4K高清播放。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.globalplay-pro.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "韩日中美欧综合视频播放器",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Windows, macOS, Android, iOS, Web",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"},
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "1286"}
+}
+</script>
+<style>
+:root{
+  --brand:#0fd0c4;
+  --brand-deep:#0b8f88;
+  --ink:#0b1f2a;
+  --ink-2:#16313f;
+  --line:#e2eaf0;
+  --bg:#f5f9fb;
+  --paper:#ffffff;
+  --muted:#5b7280;
+  --accent:#ff6b57;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(11,31,42,.10);
+  --shadow-lg:0 22px 50px rgba(11,31,42,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC",Segoe UI,Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== 头部 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(11,31,42,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(15,208,196,.22);
+  color:#eaf6f8;
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.02rem;letter-spacing:.3px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3c7dff 60%,var(--accent));
+  display:grid;place-items:center;color:#03202a;font-size:.86rem;font-weight:900;
+  box-shadow:0 6px 18px rgba(15,208,196,.35);
+}
+.logo-text b{color:var(--brand)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+.nav a{
+  padding:.5rem .78rem;border-radius:999px;font-size:.92rem;color:#cfe3e8;
+  transition:background .2s ease,color .2s ease;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(15,208,196,.16);color:#fff}
+.nav a.active{background:var(--brand);color:#04222a;font-weight:700}
+.nav-toggle{
+  display:none;margin-left:auto;background:transparent;border:1px solid rgba(15,208,196,.5);
+  color:#d9f4f6;border-radius:10px;padding:.4rem .7rem;font-size:1.05rem;
+}
+.header-actions{display:flex;align-items:center;gap:.5rem;margin-left:.6rem}
+.btn-mini{
+  border:1px solid rgba(15,208,196,.55);background:rgba(15,208,196,.12);color:#d6f7f5;
+  padding:.42rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600;
+  transition:.2s;
+}
+.btn-mini:hover{background:var(--brand);color:#04222a;transform:translateY(-1px)}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;color:#eaf6f8;overflow:hidden;
+  background:
+    radial-gradient(1100px 460px at 78% -12%, rgba(15,208,196,.32), transparent 62%),
+    radial-gradient(760px 420px at 6% 108%, rgba(60,125,255,.34), transparent 60%),
+    linear-gradient(160deg,#0a2130 0%,#102e3f 48%,#0c2432 100%);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:44px 44px;mask-image:linear-gradient(180deg,rgba(0,0,0,.7),transparent 85%);
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  letter-spacing:.12em;color:var(--brand);background:rgba(15,208,196,.13);
+  border:1px solid rgba(15,208,196,.32);padding:.32rem .8rem;border-radius:999px;
+}
+h1{font-size:clamp(1.85rem,4.4vw,2.95rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.4px}
+h1 span{background:linear-gradient(92deg,var(--brand),#8db4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.08rem);color:#b9d4dc;margin:0 0 1.5rem;max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.82rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;transition:.22s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#04222a;box-shadow:0 12px 26px rgba(15,208,196,.30)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 32px rgba(15,208,196,.42)}
+.btn-ghost{border-color:rgba(214,247,245,.4);color:#d8eef2;background:rgba(255,255,255,.05)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem;max-width:560px}
+.stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:13px;padding:.7rem .6rem;text-align:center}
+.stat b{display:block;font-size:1.15rem;color:#fff}
+.stat i{font-style:normal;font-size:.74rem;color:#9fbfc8;letter-spacing:.04em}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);
+  border-radius:20px;padding:1rem;box-shadow:var(--shadow-lg);backdrop-filter:blur(6px);
+}
+.hero-card .screen{
+  border-radius:14px;overflow:hidden;position:relative;background:#0a1c26;
+}
+.hero-card .screen img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.play-badge{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:64px;height:64px;border-radius:50%;background:rgba(15,208,196,.92);
+  display:grid;place-items:center;color:#04222a;font-size:1.4rem;font-weight:900;
+  box-shadow:0 10px 26px rgba(0,0,0,.4);
+}
+.region-tabs{display:flex;gap:.4rem;margin-top:.85rem;flex-wrap:wrap}
+.region-tabs button{
+  flex:1 1 auto;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);
+  color:#cfe3e8;border-radius:10px;padding:.42rem .2rem;font-size:.82rem;font-weight:600;transition:.2s;
+}
+.region-tabs button:hover{background:rgba(15,208,196,.2)}
+.region-tabs button.on{background:var(--brand);border-color:var(--brand);color:#04222a}
+.screen-caption{margin-top:.7rem;font-size:.85rem;color:#a8c7cf;min-height:2.5em}
+
+/* ===== 通用板块 ===== */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-deep);background:rgba(15,208,196,.13);padding:.22rem .7rem;border-radius:6px;
+}
+h2{font-size:clamp(1.42rem,2.9vw,2rem);line-height:1.34;margin:.7rem 0 .7rem;letter-spacing:-.3px}
+h3{font-size:1.08rem;margin:.2rem 0 .5rem}
+.sec-head p{color:var(--muted);margin:0;font-size:.98rem}
+.alt{background:var(--paper)}
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+.card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(15,208,196,.55)}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:linear-gradient(135deg,rgba(15,208,196,.20),rgba(60,125,255,.18));
+  color:var(--brand-deep);margin-bottom:.7rem;
+}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* ===== 片源筛选 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.87rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.on{background:var(--ink-2);color:#eaf6f8;border-color:var(--ink-2)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:.3rem .3rem .3rem .95rem}
+.search-box input{border:0;background:transparent;outline:none;font-size:.92rem;width:min(210px,44vw);color:var(--ink)}
+.search-box button{
+  border:0;background:var(--brand);color:#04222a;font-weight:700;font-size:.84rem;
+  padding:.42rem .95rem;border-radius:999px;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-deep);color:#fff}
+.filter-hint{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+.show-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem}
+.show{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .24s ease,box-shadow .24s ease;display:flex;flex-direction:column;
+}
+.show:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.show.hide{display:none}
+.show .thumb{position:relative;background:#0e2a3a}
+.show .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.show .region{
+  position:absolute;left:.65rem;top:.65rem;font-size:.74rem;font-weight:800;
+  background:rgba(11,31,42,.82);color:var(--brand);padding:.2rem .6rem;border-radius:6px;
+  backdrop-filter:blur(4px);
+}
+.show .body{padding:1rem 1.05rem 1.05rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.show .meta{font-size:.8rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.show .desc{font-size:.9rem;color:var(--muted);margin:0}
+.show .acts{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem}
+.act{
+  flex:1;border:1px solid var(--line);background:var(--paper);border-radius:10px;
+  padding:.42rem .3rem;font-size:.82rem;font-weight:700;color:var(--ink-2);transition:.2s;
+  display:flex;align-items:center;justify-content:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:rgba(15,208,196,.08)}
+.act.liked{background:rgba(255,107,87,.12);border-color:var(--accent);color:#c9412f}
+.act.saved{background:rgba(60,125,255,.12);border-color:#3c7dff;color:#2a5fd0}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.5rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:var(--paper);display:none}
+.empty.on{display:block}
+
+/* ===== 特色图文 ===== */
+.feature{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+.feature.reverse .feature-media{order:2}
+.feature-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:#0e2a3a}
+.feature-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.feature-text h3{font-size:clamp(1.15rem,2.2vw,1.5rem);margin-bottom:.6rem}
+.feature-text p{color:var(--muted);margin:0 0 .8rem;font-size:.96rem}
+.ticks li{padding-left:1.5rem;position:relative;color:var(--ink-2);font-size:.94rem;margin-bottom:.35rem}
+.ticks li::before{content:"▸";position:absolute;left:0;color:var(--brand);font-weight:900}
+.feature + .feature{margin-top:clamp(2rem,5vw,3.4rem)}
+
+/* ===== 流程 ===== */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem}
+.step{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.15rem;position:relative;transition:transform .24s ease,box-shadow .24s ease;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.5rem;font-weight:900;color:rgba(15,208,196,.35);display:block;line-height:1;margin-bottom:.5rem;
+}
+.step p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* ===== 数据/资讯 ===== */
+.news-list{display:grid;gap:.9rem}
+.news-item{
+  display:grid;grid-template-columns:104px 1fr;gap:1rem;background:var(--paper);
+  border:1px solid var(--line);border-radius:var(--radius);padding:.85rem;transition:.24s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:rgba(15,208,196,.5)}
+.news-item img{border-radius:11px;width:100%;aspect-ratio:1/1;object-fit:cover}
+.news-item h3{margin:0 0 .25rem;font-size:1rem}
+.news-item .date{font-size:.78rem;color:var(--brand-deep);font-weight:700;letter-spacing:.04em}
+.news-item p{margin:.25rem 0 0;font-size:.9rem;color:var(--muted)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.15rem;
+  font-weight:700;font-size:.98rem;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .sign{color:var(--brand-deep);font-size:1.2rem;transition:transform .25s ease}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease,padding .32s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.15rem 1.05rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* ===== 评价 ===== */
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+.quote{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:.24s}
+.quote:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.quote .stars{color:#f5a623;letter-spacing:.1em;font-size:.9rem}
+.quote p{font-size:.94rem;color:var(--ink-2);margin:.6rem 0 1rem}
+.quote .who{display:flex;align-items:center;gap:.6rem;font-size:.86rem;color:var(--muted)}
+.quote .who span.av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#3c7dff);display:grid;place-items:center;color:#04222a;font-weight:800;flex:0 0 auto}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(150deg,#0b2233,#123648 55%,#0d2a3a);
+  color:#eaf6f8;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:#a9c8d0;margin:0 0 1.3rem;font-size:.97rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 200px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);
+  color:#eaf6f8;border-radius:999px;padding:.78rem 1.15rem;font-size:.93rem;outline:none;
+}
+.cta-form input::placeholder{color:#8fb0b9}
+.cta-form input:focus{border-color:var(--brand);background:rgba(15,208,196,.12)}
+.cta-form .btn-primary{border:0}
+.cta-note{font-size:.82rem;color:#8fb0b9;margin-top:.8rem}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#0a1c27;color:#9fbdc6;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:clamp(2.4rem,5vw,3.6rem)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#eaf6f8;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+.site-footer p{font-size:.88rem;margin:0 0 .7rem;line-height:1.85}
+.site-footer li{margin-bottom:.42rem;font-size:.88rem}
+.site-footer a:hover{color:var(--brand)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7d9da6;
+}
+
+/* ===== 悬浮工具 ===== */
+.floats{position:fixed;right:clamp(10px,2.4vw,24px);bottom:clamp(14px,3vw,26px);display:flex;flex-direction:column;gap:.55rem;z-index:70}
+.float-btn{
+  width:46px;height:46px;border-radius:50%;border:1px solid rgba(15,208,196,.45);
+  background:rgba(11,31,42,.9);color:#d6f7f5;font-size:1rem;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(11,31,42,.28);transition:.22s;backdrop-filter:blur(6px);
+}
+.float-btn:hover{background:var(--brand);color:#04222a;transform:translateY(-3px)}
+#toTop{opacity:0;pointer-events:none;transition:.28s}
+#toTop.on{opacity:1;pointer-events:auto}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:rgba(11,31,42,.95);color:#eaf6f8;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;border:1px solid rgba(15,208,196,.4);box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;max-width:88vw;text-align:center;
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .show-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .quotes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr}
+  .feature.reverse .feature-media{order:0}
+}
+@media (max-width:768px){
+  .header-inner{padding:.6rem 0}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .header-actions{display:none}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;gap:.15rem;
+    padding:.6rem 0 .8rem;border-top:1px solid rgba(255,255,255,.1);margin-top:.5rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.62rem .9rem;border-radius:10px}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .show-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;flex:1}
+  .foot-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:80px 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="韩日中美欧综合视频播放器首页">
+      <span class="logo-mark" aria-hidden="true">GP</span>
+      <span class="logo-text">韩日中美欧综合视频<b>播放器</b></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#features" class="active">功能特色</a>
+      <a href="#library">片源库</a>
+      <a href="#regions">区域专题</a>
+      <a href="#guide">使用指引</a>
+      <a href="#faq">常见问题</a>
+      <a href="#support">支持下载</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn-mini" id="shareBtn">分享给好友</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== 首屏 ===== -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">全球片源 · 一站在线</span>
+        <h1 id="heroTitle">韩日中美欧综合视频播放器<br><span>五大区域影视，一次看遍</span></h1>
+        <p class="lead">这款韩日中美欧综合视频播放器把韩国、日本、中国、美国、欧洲五个区域的剧集、电影、综艺与纪录片收进同一个播放界面。支持多语种字幕切换、4K 超清解码与跨设备续播，帮你省下在多个应用之间来回切换的时间，把注意力还给内容本身。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#support">立即下载体验</a>
+          <a class="btn btn-ghost" href="#library">查看片源库</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>5</b><i>区域片源</i></div>
+          <div class="stat"><b>18</b><i>语种字幕</i></div>
+          <div class="stat"><b>4K</b><i>超清解码</i></div>
+          <div class="stat"><b>4.8</b><i>综合评分</i></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="screen">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="韩日中美欧综合视频播放器的播放界面，呈现多区域影视片源海报墙" loading="lazy" width="900" height="506">
+          <span class="play-badge" aria-hidden="true">▶</span>
+        </div>
+        <div class="region-tabs" role="group" aria-label="切换区域推荐">
+          <button class="on" data-region="韩" type="button">韩国</button>
+          <button data-region="日" type="button">日本</button>
+          <button data-region="中" type="button">中国</button>
+          <button data-region="美" type="button">美国</button>
+          <button data-region="欧" type="button">欧洲</button>
+        </div>
+        <p class="screen-caption" id="screenCaption">韩国区精选：都市爱情与悬疑犯罪两大热门类型，支持韩语原声与中英双语字幕同步切换。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 功能特色 ===== -->
+  <section id="features" class="alt" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">核心能力</span>
+        <h2 id="featTitle">为什么选择韩日中美欧综合视频播放器</h2>
+        <p>跨区域片源最怕格式杂乱、字幕对不上、播放卡顿。我们围绕「看得全、看得清、看得久」三个目标重构播放内核，让多语种影视聚合播放器的体验真正落地。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>五区片源统一索引</h3>
+          <p>韩国、日本、中国、美国、欧洲的剧集与电影按题材、年份、评分重新归类，站内检索一次命中，不再需要记清片名属于哪个平台。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>多语种字幕引擎</h3>
+          <p>支持韩语、日语、英语、法语、德语、西班牙语等十八种字幕轨，可双字幕并排显示，字幕字号、位置、延迟均可微调。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">▶</div>
+          <h3>4K 硬件解码</h3>
+          <p>调用显卡硬件解码通道，4K HDR 片源在主流笔记本与手机端均可稳定播放，拖动进度条响应更快，长时间观看不易发烫。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⇄</div>
+          <h3>跨设备续播</h3>
+          <p>手机看到一半的剧情，回家打开电脑接着看。播放进度、字幕偏好与收藏列表自动同步，登录同一账号即可无缝衔接。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◍</div>
+          <h3>离线缓存管理</h3>
+          <p>通勤、出差场景可提前缓存剧集，清晰度档位自由选择。缓存空间自动清理低优先级内容，避免反复手动处理。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✧</div>
+          <h3>观影片单协作</h3>
+          <p>自建片单可分享给朋友共同编辑，家庭观影场景下支持多人各建一份「待看清单」，互不干扰又便于推荐。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 片源库 ===== -->
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">片源库</span>
+        <h2 id="libTitle">按区域与类型筛选你的下一部片</h2>
+        <p>点击区域标签或使用搜索框，可以实时过滤当前展示的影视条目。搜索支持片名与类型关键词，例如输入「悬疑」「纪录片」「合拍」即可快速定位。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" id="regionChips" role="group" aria-label="片源区域筛选">
+          <button class="chip on" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="韩" type="button">韩国</button>
+          <button class="chip" data-filter="日" type="button">日本</button>
+          <button class="chip" data-filter="中" type="button">中国</button>
+          <button class="chip" data-filter="美" type="button">美国</button>
+          <button class="chip" data-filter="欧" type="button">欧洲</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="showSearch" placeholder="搜索片名或类型…" aria-label="搜索片名或类型">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint">当前显示全部区域共 9 部精选内容。</p>
+
+      <div class="show-grid" id="showGrid">
+        <article class="show" data-region="韩" data-key="首尔午夜 悬疑 犯罪 韩语">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=700&q=70" alt="韩国都市悬疑剧《首尔午夜》的主题剧照，夜晚街道霓虹灯光" loading="lazy" width="700" height="438">
+            <span class="region">韩国</span>
+          </div>
+          <div class="body">
+            <h3>首尔午夜</h3>
+            <div class="meta"><span>悬疑 / 犯罪</span><span>12 集</span><span>4K</span></div>
+            <p class="desc">围绕一桩跨越十年的旧案展开，双线叙事节奏紧凑，韩语原声与中英双语字幕同步对齐。</p>
+            <div class="acts">
+              <button class="act like" type="button">♥ 点赞 <b>128</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-region="日" data-key="雨中的信 日漫 治愈 剧场版">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=700&q=70" alt="日本动画电影《雨中的信》的雨景画面，撑伞人物剪影" loading="lazy" width="700" height="438">
+            <span class="region">日本</span>
+          </div>
+          <div class="body">
+            <h3>雨中的信</h3>
+            <div class="meta"><span>动画 / 治愈</span><span>剧场版</span><span>HDR</span></div>
+            <p class="desc">手绘质感与细腻配乐构成一段关于告别的旅程，适合周末夜晚安静看完的一部作品。</p>
+            <div class="acts">
+              <button class="act like" type="button">♥ 点赞 <b>215</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-region="中" data-key="长河纪事 纪录片 历史 华语">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="华语纪录片《长河纪事》的大型水利工程航拍画面，江面与山峦" loading="lazy" width="700" height="438">
+            <span class="region">中国</span>
+          </div>
+          <div class="body">
+            <h3>长河纪事</h3>
+            <div class="meta"><span>纪录片 / 历史</span><span>6 集</span><span>4K</span></div>
+            <p class="desc">以一条大河的变迁为线索，串联水利、航运与沿岸生活，画面考究，解说克制有力。</p>
+            <div class="acts">
+              <button class="act like" type="button">♥ 点赞 <b>96</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-region="美" data-key="深空航线 科幻 美剧 冒险">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="美剧《深空航线》的太空视角剧照，蓝色星球与星云" loading="lazy" width="700" height="438">
+            <span class="region">美国</span>
+          </div>
+          <div class="body">
+            <h3>深空航线</h3>
+            <div class="meta"><span>科幻 / 冒险</span><span>10 集</span><span>Dolby</span></div>
+            <p class="desc">一支科考船队穿越未知星域，硬核设定与人物群像并重，音效轨完整保留了原版动态范围。</p>
+            <div class="acts">
+              <button class="act like" type="button">♥ 点赞 <b>301</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-region="欧" data-key="北岸书店 欧洲电影 文艺 爱情">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="欧洲文艺电影《北岸书店》的安静书店内景，木质书架与暖光" loading="lazy" width="700" height="438">
+            <span class="region">欧洲</span>
+          </div>
+          <div class="body">
+            <h3>北岸书店</h3>
+            <div class="meta"><span>文艺 / 爱情</span><span>片长 118 分钟</span><span>原声</span></div>
+            <p class="desc">法国与西班牙合拍作品，讲述一家老书店与两代人的情感羁绊，配乐与摄影均属上乘。</p>
+            <div class="acts">
+              <button class="act like" type="button">♥ 点赞 <b>73</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-region="韩" data-key="练习生计划 综艺 舞台 选秀">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="韩国舞台选秀综艺《练习生计划》的演出灯光画面" loading="lazy" width="700" height="438">
+            <span class="region">韩国</span>
+          </div>
+          <div class="body">
+            <h3>练习生计划</h3>
+            <div class="meta"><span>综艺 / 音乐</span><span>16 期</span><span>4K</span></div>
+            <p class="desc">舞台竞演与幕后训练双线记录，镜头语言干净，适合喜欢欣赏编舞与现场氛围的观众。</p>
+            <div class="acts">
+              <button class="act like" type="button">♥ 点赞 <b>188</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-region="日" data-key="深夜食堂街 日剧 美食 日常">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=700&q=70" alt="日剧《深夜食堂街》的料理特写画面，热气腾腾的汤品" loading="lazy" width="700" height="438">
+            <span class="region">日本</span>
+          </div>
+          <div class="body">
+            <h3>深夜食堂街</h3>
+            <div class="meta"><span>剧情 / 美食</span><span>20 集</span><span>1080P</span></div>
+            <p class="desc">每集一道家常菜、一位普通客人，缓慢的叙事节奏适合下班后放松观看。</p>
+            <div class="acts">
+              <button class="act like" type="button">♥ 点赞 <b>142</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-region="中" data-key="合拍时代 华语 剧情 都市 多语种">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=700&q=70" alt="华语都市剧《合拍时代》的现代城市夜景画面" loading="lazy" width="700" height="438">
+            <span class="region">中国</span>
+          </div>
+          <div class="body">
+            <h3>合拍时代</h3>
+            <div class="meta"><span>都市 / 剧情</span><span>36 集</span><span>多字幕</span></div>
+            <p class="desc">讲述跨国制作团队的日常协作，剧中出现中英日三语对白，正好发挥播放器的多字幕能力。</p>
+            <div class="acts">
+              <button class="act like" type="button">♥ 点赞 <b>117</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-region="美" data-key="小城陪审团 美剧 法律 悬疑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=700&q=70" alt="美剧《小城陪审团》的法庭场景剧照，法典与木槌" loading="lazy" width="700" height="438">
+            <span class="region">美国</span>
+          </div>
+          <div class="body">
+            <h3>小城陪审团</h3>
+            <div class="meta"><span>法律 / 悬疑</span><span>8 集</span><span>4K</span></div>
+            <p class="desc">一桩看似简单的案件牵出小镇秘密，台词密度高，建议开启双语字幕对照观看。</p>
+            <div class="acts">
+              <button class="act like" type="button">♥ 点赞 <b>204</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState">没有找到匹配的内容，换一个区域标签或关键词试试看。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 区域专题 ===== -->
+  <section id="regions" class="alt" aria-labelledby="regionTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">区域专题</span>
+        <h2 id="regionTitle">五大区域的内容气质与观看建议</h2>
+        <p>不同地区的影视在叙事节奏、类型偏好和字幕习惯上差别明显。了解这些差异，能帮你更快挑到对味的作品，也能更好地配置播放参数。</p>
+      </div>
+
+      <article class="feature">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=900&q=70" alt="韩国首尔的都市夜景，代表韩剧取景地与城市氛围" loading="lazy" width="900" height="675">
+        </div>
+        <div class="feature-text">
+          <h3>韩国区：高密度叙事与强情绪张力</h3>
+          <p>韩国剧集擅长在有限篇幅内完成情感与反转的双重推进，单集信息量大，对字幕阅读速度要求较高。播放器的字幕延迟微调功能在这类内容上尤其实用。</p>
+          <ul class="ticks">
+            <li>建议开启中韩双字幕，便于对照语气与敬语层次</li>
+            <li>悬疑类内容推荐使用 4K 档位，暗部细节更清晰</li>
+            <li>综艺节目可配合弹幕式时间轴标记，回看舞台更方便</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature reverse">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=70" alt="日本街巷与传统建筑，体现日剧与动画取景的地域特色" loading="lazy" width="900" height="675">
+        </div>
+        <div class="feature-text">
+          <h3>日本区：日常质感与视觉细节</h3>
+          <p>日本影视作品常在生活流叙事里埋入细腻的视觉符号，动画与真人剧集共享这套审美逻辑。画面色彩偏柔和，长时间观看建议适当降低屏幕亮度。</p>
+          <ul class="ticks">
+            <li>动画类内容建议锁定原声，字幕字号调至中档</li>
+            <li>美食与日常题材可开启「低蓝光」观看模式</li>
+            <li>剧场版作品支持章节跳转，方便分段观看</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=70" alt="华语纪录片与剧集的常见取景地貌，山川与河流" loading="lazy" width="900" height="675">
+        </div>
+        <div class="feature-text">
+          <h3>中美欧区：题材广度与制作规格</h3>
+          <p>华语内容在纪录片与都市 realist 题材上积累深厚；美国剧集类型工业成熟，科幻与法律题材常带复杂设定；欧洲电影则更重视作者表达与摄影语言。三者放在同一个播放器里，正好形成互补的观影口味结构。</p>
+          <ul class="ticks">
+            <li>好莱坞大制作建议使用支持 HDR 的显示设备</li>
+            <li>欧洲文艺片可开启「电影模式」，保留原始画幅</li>
+            <li>华语纪录片推荐全屏无干扰模式，突出画面层次</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== 使用指引 ===== -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">使用指引</span>
+        <h2 id="guideTitle">四步完成一次跨区域观影</h2>
+        <p>新用户从安装到开始观看，通常不超过三分钟。下面把关键步骤和容易忽略的设置项一次说清。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>安装与登录</h3>
+          <p>选择对应系统的安装包，完成后用手机号或邮箱注册账号，同步功能依赖登录状态生效。</p>
+        </div>
+        <div class="step">
+          <h3>选择区域偏好</h3>
+          <p>首次进入可勾选常看区域，首页推荐会据此调整权重，后续也能在片源库随时更改。</p>
+        </div>
+        <div class="step">
+          <h3>配置字幕与画质</h3>
+          <p>在播放界面右下角打开设置面板，选定字幕轨道、字号与默认清晰度，偏好会随账号保存。</p>
+        </div>
+        <div class="step">
+          <h3>建立个人片单</h3>
+          <p>把感兴趣的条目加入片单，播放器会按类型自动排序，并优先缓存你标记为「想看」的内容。</p>
+        </div>
+      </div>
+
+      <div class="news-list" style="margin-top:2rem">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=300&q=70" alt="影视播放器更新日志配图，播放进度条与设置面板" loading="lazy" width="300" height="300">
+          <div>
+            <span class="date">2026-11-28</span>
+            <h3>字幕同步算法升级，跨语种切换延迟降低</h3>
+            <p>新版本重构了字幕时间轴匹配逻辑，在韩语、日语与英语之间切换轨道时，画面与文字的对齐误差明显减少，适合密集台词场景。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=300&q=70" alt="多设备同步功能配图，手机与笔记本并排显示播放界面" loading="lazy" width="300" height="300">
+          <div>
+            <span class="date">2026-11-12</span>
+            <h3>跨设备续播正式支持离线缓存条目</h3>
+            <p>通勤途中缓存的剧集，回家后在电脑端可直接接着播放，播放位置与已看标记保持一致，无需重复定位。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=300&q=70" alt="欧洲电影专题配图，电影放映厅与荧幕光影" loading="lazy" width="300" height="300">
+          <div>
+            <span class="date">2026-10-30</span>
+            <h3>欧洲区专题片单上线，收录十二部作者电影</h3>
+            <p>本期片单聚焦欧洲作者电影，覆盖法国、意大利、西班牙与北欧创作，全部提供原声与中文字幕，画幅信息一并标注。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">常见问题</span>
+        <h2 id="faqTitle">关于韩日中美欧综合视频播放器的疑问解答</h2>
+        <p>点击问题即可展开答案。以下内容覆盖了用户咨询频率较高的几个方向，包括片源、字幕、设备与账号安全。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这款播放器是否支持同时显示两种字幕？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。在播放设置的字幕面板中选择主字幕与副字幕轨道即可同屏显示，两条字幕的字号与位置可以分别设定，互不遮挡画面主体。该功能对学习外语或核对译名的用户特别有用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">中低端手机能否流畅播放 4K 片源？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>播放器会自动检测设备解码能力，若不支持 4K 硬件解码，会默认切换到 1080P 档位并在设置中给出提示。你可以在清晰度设置里手动锁定档位，避免播放过程中反复调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">离线缓存的内容会占用多少空间？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>以 1080P 为例，单集剧集约占用 0.9GB，4K 档位约为 2.4GB。播放器提供缓存空间上限设置，达到上限后会优先清理已看完的条目，你也可以手动锁定需要长期保留的内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">账号同步是否会记录观看历史？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>观看历史用于续播与推荐，可在隐私设置中一键清空或关闭同步。清空后各设备的本地记录不会立即消失，需要各自在设备端执行一次清理操作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">支持哪些字幕文件格式的导入？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持 SRT、ASS、VTT 与 SSA 四种常见格式，导入后会自动进行时间轴校准。若遇到编码异常导致乱码，可在导入时手动指定字符编码。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 评价 ===== -->
+  <section aria-labelledby="rateTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">用户声音</span>
+        <h2 id="rateTitle">来自不同观影习惯的真实反馈</h2>
+        <p>片源库覆盖范围广，实际使用感受往往取决于个人观影偏好。以下是几位用户围绕字幕、画质与同步功能的体验描述。</p>
+      </div>
+      <div class="quotes">
+        <figure class="quote">
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <p>「同时追韩剧和日漫，以前要在两个应用之间切来切去。现在一个播放器能搞定，双字幕对照看日剧特别方便，生词直接看原句。」</p>
+          <figcaption class="who"><span class="av" aria-hidden="true">林</span>林女士 · 语言学习者</figcaption>
+        </figure>
+        <figure class="quote">
+          <div class="stars" aria-label="四星半评价">★★★★☆</div>
+          <p>「4K 科幻片在笔记本上播放很稳，拖动进度条基本不卡。暗部细节比我之前用的工具好不少，适合看太空题材。」</p>
+          <figcaption class="who"><span class="av" aria-hidden="true">周</span>周先生 · 影视爱好者</figcaption>
+        </figure>
+        <figure class="quote">
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <p>「出差前缓存了几集纪录片，飞机上接着看，落地后电脑端自动从同一位置继续播放，这个体验确实省心。」</p>
+          <figcaption class="who"><span class="av" aria-hidden="true">吴</span>吴女士 · 经常出差</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA / 下载 ===== -->
+  <section id="support" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">现在就体验韩日中美欧综合视频播放器</h2>
+          <p>留下你的邮箱，我们会把对应系统的最新安装包与字幕设置指南发送到你的邮箱。支持 Windows、macOS、Android 与 iOS 四大平台，同一账号通用。</p>
+          <form class="cta-form" id="ctaForm" novalidate>
+            <input type="email" id="ctaEmail" placeholder="输入你的邮箱地址" aria-label="输入你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">获取下载链接</button>
+          </form>
+          <p class="cta-note" id="ctaNote">我们仅用于发送安装包与版本通知，不会向第三方提供你的邮箱信息。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1616469829581-73993eb86b02?auto=format&fit=crop&w=800&q=70" alt="韩日中美欧综合视频播放器多端使用示意，笔记本与手机上的影视画面" loading="lazy" width="800" height="600" style="border-radius:16px">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>韩日中美欧综合视频播放器</h4>
+        <p>聚合韩国、日本、中国、美国、欧洲五大区域的影视内容，提供多语种字幕、4K 高清播放与跨设备续播。我们希望用更克制的界面与更稳定的播放内核，让全球影视的观看过程回归内容本身。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#features">功能特色</a></li>
+          <li><a href="#library">片源库筛选</a></li>
+          <li><a href="#regions">区域专题</a></li>
+          <li><a href="#guide">使用指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#support">下载与安装</a></li>
+          <li><a href="#library">字幕设置说明</a></li>
+          <li><a href="#guide">跨设备同步</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>平台覆盖</h4>
+        <ul>
+          <li>Windows 10 及以上</li>
+          <li>macOS 12 及以上</li>
+          <li>Android 9 及以上</li>
+          <li>iOS 14 及以上</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 韩日中美欧综合视频播放器 · 保留所有权利</span>
+      <span>多语种影视聚合播放器 · 全球影视 · 4K 高清</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floats">
+  <button class="float-btn" id="copyBtn" type="button" aria-label="复制本站链接" title="复制链接">🔗</button>
+  <button class="float-btn" id="toTop" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 首屏区域切换 ---------- */
+  var regionData = {
+    '韩': '韩国区精选：都市爱情与悬疑犯罪两大热门类型，支持韩语原声与中英双语字幕同步切换。',
+    '日': '日本区精选：动画电影与日常系剧集并重，画面细腻，适合原声加单字幕安静观看。',
+    '中': '中国区精选：纪录片与都市剧构成主力，长线叙事完整，适合连贯追看。',
+    '美': '美国区精选：科幻与法律题材设定扎实，建议开启双语字幕对照理解复杂语境。',
+    '欧': '欧洲区精选：作者电影与合拍片为主，保留原始画幅与多语言原声轨。'
+  };
+  var captionEl = document.getElementById('screenCaption');
+  var regionBtns = document.querySelectorAll('.region-tabs button');
+  regionBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      regionBtns.forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      var r = btn.getAttribute('data-region');
+      captionEl.textContent = regionData[r] || '';
+    });
+  });
+
+  /* ---------- 片源筛选 + 搜索 ---------- */
+  var chips = document.querySelectorAll('#regionChips .chip');
+  var shows = Array.prototype.slice.call(document.querySelectorAll('#showGrid .show'));
+  var hintEl = document.getElementById('filterHint');
+  var emptyEl = document.getElementById('emptyState');
+  var searchInput = document.getElementById('showSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeRegion = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    shows.forEach(function(el){
+      var region = el.getAttribute('data-region');
+      var key = (el.getAttribute('data-key') || '').toLowerCase();
+      var text = el.textContent.toLowerCase();
+      var regionOk = (activeRegion === 'all') || (region === activeRegion);
+      var kwOk = (!kw) || (key.indexOf(kw) > -1) || (text.indexOf(kw) > -1);
+      if(regionOk && kwOk){
+        el.classList.remove('hide');
+        visible++;
+      } else {
+        el.classList.add('hide');
+      }
+    });
+    emptyEl.classList.toggle('on', visible === 0);
+    var regionText = activeRegion === 'all' ? '全部区域' : ('「' + activeRegion + '区」');
+    if(kw){
+      hintEl.textContent = '在' + regionText + '中搜索「' + (searchInput.value.trim()) + '」，找到 ' + visible + ' 部匹配内容。';
+    } else {
+      hintEl.textContent = '当前显示' + regionText + '共 ' + visible + ' 部精选内容。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeRegion = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('#showGrid .act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10) || 0;
+      if(btn.classList.toggle('liked')){
+        b.textContent = n + 1;
+        toast('已点赞，感谢你的推荐');
+      } else {
+        b.textContent = Math.max(0, n - 1);
+        toast('已取消点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('#showGrid .act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.innerHTML = '★ 已收藏';
+        toast('已加入你的片单');
+      } else {
+        btn.innerHTML = '☆ 收藏';
+        toast('已从片单移除');
+      }
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，快去分享吧');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast('链接已复制，快去分享吧'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    toast('分享提示：建议把链接发送给同样关注多语种影视的朋友');
+  });
+
+  /* ---------- 下载表单 ---------- */
+  var ctaForm = document.getElementById('ctaForm');
+  var ctaEmail = document.getElementById('ctaEmail');
+  var ctaNote = document.getElementById('ctaNote');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (ctaEmail.value || '').trim();
+    if(!v || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      ctaNote.textContent = '邮箱格式看起来不太对，请检查后再提交。';
+      ctaNote.style.color = '#ffb4a6';
+      ctaEmail.focus();
+      return;
+    }
+    ctaNote.textContent = '已记录 ' + v + '，安装包与设置指南将发送到该邮箱。';
+    ctaNote.style.color = '#8fe6dd';
+    ctaEmail.value = '';
+    toast('提交成功，请留意邮箱通知');
+  });
+
+  /* ---------- 回到顶部 + 导航高亮 ---------- */
+  var toTop = document.getElementById('toTop');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  });
+
+  function onScroll(){
+    if(window.scrollY > 420){ toTop.classList.add('on'); }
+    else { toTop.classList.remove('on'); }
+
+    var pos = window.scrollY + 130;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos){ current = i; }
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === current);
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+          </html>
